@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.practica{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.practica > h2{
+  margin: 35px 0;
+}
+
+table {
+  border: 1px solid #000;
+  border-collapse: collapse;
+}
+
+th{
+    border: 1px solid #000;
+    padding: 10px 0;
+}
+
+td {
+  border: 1px solid #000;
+  width: 300px;
+  padding-left: 30px;
+}
+
+td.explica{
+  background-color: lightgray;
+  height: 80px;
+  border: 1px solid #000;
+}
+
+td.imagen{
+  padding: 0;
+}
+
+img{
+  width: 300px;
+  display: block;
+}

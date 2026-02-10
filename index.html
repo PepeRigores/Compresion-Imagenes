@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="practica">
+        <h2>1. Optimización conservando el formato</h2>
+        <table>
+            <tr>
+                <th>Original</th>
+                <th>Info Original</th>
+                <th>Comprimida</th>
+                <th>Info Comprimida</th>
+
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/01.gif" alt="Imagen01"></td>
+                <td>Peso: <br>81.9 kB</td>
+                <td class="imagen"><img src="img comp1/01c1.gif" alt="Imagen 01c1"></td>
+                <td>Peso: <br>81.4 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión = 1%  ➜  Herramienta: iloveimg</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/02.jpg" alt="Imagen02"></td>
+                <td>Peso: <br>425.9 kB</td>
+                <td class="imagen"><img src="img comp1/02c1.jpg" alt="Imagen 02c1"></td>
+                <td>Peso: <br>327.8 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: x %  ➜ Herramienta: Squoosh  ⇨  Quality: 70</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/03.jpg" alt="Imagen03"></td>
+                <td>Peso: <br>2.6 MB</td>
+                <td class="imagen"><img src="img comp1/03c1.jpg" alt="Imagen 03c1"></td>
+                <td>Peso: <br>1.8 MB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: x %  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/04.jpg" alt="Imagen04"></td>
+                <td>Peso: <br>8.3 MB</td>
+                <td class="imagen"><img src="img comp1/04c1.jpg" alt="Imagen 04c1"></td>
+                <td>Peso: <br>4.9 MB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 41%  ➜  Herramienta: Squoosh  ⇨  Quality: 60</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/05.jpg" alt="Imagen05"></td>
+                <td><strong>Peso:</strong><br>1.6 MB</td>
+                <td class="imagen"><img src="img comp1/05c1.jpg" alt="Imagen 05c1"></td>
+                <td><strong>Peso:</strong><br>1.2 MB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 27%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/06.jpg" alt="Imagen06"></td>
+                <td><strong>Peso:</strong><br>372.2 kB</td>
+                <td class="imagen"><img src="img comp1/06c1.jpg" alt="Imagen 06c1"></td>
+                <td><strong>Peso:</strong><br>308.9 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 17%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/07.jpg" alt="Imagen07"></td>
+                <td><strong>Peso:</strong><br>252.4 kB</td>
+                <td class="imagen"><img src="img comp1/07c1.jpg" alt="Imagen 07c1"></td>
+                <td>strong>Peso:</strong><br>219.7 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 13%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/08.jpg" alt="Imagen08"></td>
+                <td><strong>Peso:</strong><br>1.1 MB</td>
+                <td class="imagen"><img src="img comp1/08c1.jpg" alt="Imagen 08c1"></td>
+                <td><strong>Peso:</strong><br>688.4 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 40%  ➜  Herramienta: Squoosh  ⇨  Quality: 60</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/09.jpg" alt="Imagen09"></td>
+                <td><strong>Peso:</strong><br>722.5 kB</td>
+                <td class="imagen"><img src="img comp1/09c1.jpg" alt="Imagen 09c1"></td>
+                <td><strong>Peso:</strong><br>501.8 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 31%  ➜  Herramienta: Squoosh  ⇨  Quality: 60</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/10.jpg" alt="Imagen10"></td>
+                <td><strong>Peso:</strong><br>350.6 kB</td>
+                <td class="imagen"><img src="img comp1/10c1.jpg" alt="Imagen 10c1"></td>
+                <td><strong>Peso:</strong><br>299.1 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 15%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/11.jpg" alt="Imagen11"></td>
+                <td><strong>Peso:</strong><br>286.5 kB</td>
+                <td class="imagen"><img src="img comp1/11c1.jpg" alt="Imagen 11c1"></td>
+                <td><strong>Peso:</strong><br>245.7 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 14%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/12.png" alt="Imagen12"></td>
+                <td><strong>Peso:</strong><br>134.9 kB</td>
+                <td class="imagen"><img src="img comp1/12c1.png" alt="Imagen 12c1"></td>
+                <td><strong>Peso:</strong><br>38.1 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 72%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/13.png" alt="Imagen13"></td>
+                <td><strong>Peso:</strong><br>1.5 MB</td>
+                <td class="imagen"><img src="img comp1/13c1.png" alt="Imagen 13c1"></td>
+                <td><strong>Peso:</strong><br>1.4 MB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 1%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/14.png" alt="Imagen14"></td>
+                <td><strong>Peso:</strong><br>427.0 kB</td>
+                <td class="imagen"><img src="img comp1/14c1.png" alt="Imagen 14c1"></td>
+                <td><strong>Peso:</strong><br>361.1 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 15%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/15.png" alt="Imagen15"></td>
+                <td><strong>Peso:</strong><br>29.0 kB</td>
+                <td class="imagen"><img src="img comp1/15c1.png" alt="Imagen 15c1"></td>
+                <td><strong>Peso:</strong><br>26.2 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión: 9%  ➜ Herramienta: TinyPNG</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/16.gif" alt="Imagen16"></td>
+                <td><strong>Peso:</strong><br>162.2 kB</td>
+                <td class="imagen"><img src="img comp1/16c1.gif" alt="Imagen 16c1"></td>
+                <td><strong>Peso:</strong><br>112.9 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Compresión = 31%  ➜  Herramienta: iloveimg</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="practica">
+        <h2>2. Optimización cambiando el formato</h2>
+        <table>
+            <tr>
+                <th>Original</th>
+                <th>Info Original</th>
+                <th>Comprimida</th>
+                <th>Info Comprimida</th>
+
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/01.gif" alt="Imagen01"></td>
+                <td>Peso: <br>81.9 kB </td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/02.jpg" alt="Imagen02"></td>
+                <td>Peso: <br>425.9 kB </td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/03.jpg" alt="Imagen03"></td>
+                <td>Peso: <br>2.6 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/04.jpg" alt="Imagen04"></td>
+                <td>Peso: <br>8.3 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/05.jpg" alt="Imagen05"></td>
+                <td><strong>Peso:</strong><br>1.6 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/06.jpg" alt="Imagen06"></td>
+                <td><strong>Peso:</strong><br>372.2 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/07.jpg" alt="Imagen07"></td>
+                <td><strong>Peso:</strong><br>252.4 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/08.jpg" alt="Imagen08"></td>
+                <td><strong>Peso:</strong><br>1.1 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/09.jpg" alt="Imagen09"></td>
+                <td><strong>Peso:</strong><br>722.5 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/10.jpg" alt="Imagen10"></td>
+                <td><strong>Peso:</strong><br>350.6 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/11.jpg" alt="Imagen11"></td>
+                <td><strong>Peso:</strong><br>286.5 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/12.png" alt="Imagen12"></td>
+                <td><strong>Peso:</strong><br>134.9 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/13.png" alt="Imagen13"></td>
+                <td><strong>Peso:</strong><br>1.5 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/14.png" alt="Imagen14"></td>
+                <td><strong>Peso:</strong><br>427.0 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/15.png" alt="Imagen15"></td>
+                <td><strong>Peso:</strong><br>29.0 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/16.gif" alt="Imagen16"></td>
+                <td><strong>Peso:</strong><br>162.2 kB</td>
+                <td class="imagen"><img src="img comp1/16c1.gif" alt="Imagen 16c1"></td>
+                <td><strong>Peso:</strong><br>112.9 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="practica">
+        <h2>3. Optimización por cambio de tamaño</h2>
+        <table>
+            <tr>
+                <th>Original</th>
+                <th>Info Original</th>
+                <th>Comprimida</th>
+                <th>Info Comprimida</th>
+
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/01.gif" alt="Imagen01"></td>
+                <td>Peso: <br>81.9 kB </td>
+                <td class="imagen"><img src="img/01.gif" alt="Imagenc01"></td>
+                <td>Peso: <br>81.4 kB</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/02.jpg" alt="Imagen02"></td>
+                <td>Peso: <br>425.9 kB </td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/03.jpg" alt="Imagen03"></td>
+                <td>Peso: <br>2.6 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/04.jpg" alt="Imagen04"></td>
+                <td>Peso: <br>8.3 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/05.jpg" alt="Imagen05"></td>
+                <td><strong>Peso:</strong><br>1.6 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/06.jpg" alt="Imagen06"></td>
+                <td><strong>Peso:</strong><br>372.2 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/07.jpg" alt="Imagen07"></td>
+                <td><strong>Peso:</strong><br>252.4 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/08.jpg" alt="Imagen08"></td>
+                <td><strong>Peso:</strong><br>1.1 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/09.jpg" alt="Imagen09"></td>
+                <td><strong>Peso:</strong><br>722.5 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/10.jpg" alt="Imagen10"></td>
+                <td><strong>Peso:</strong><br>350.6 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/11.jpg" alt="Imagen11"></td>
+                <td><strong>Peso:</strong><br>286.5 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/12.png" alt="Imagen12"></td>
+                <td><strong>Peso:</strong><br>134.9 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/13.png" alt="Imagen13"></td>
+                <td><strong>Peso:</strong><br>1.5 MB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/14.png" alt="Imagen14"></td>
+                <td><strong>Peso:</strong><br>427.0 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/15.png" alt="Imagen15"></td>
+                <td><strong>Peso:</strong><br>29.0 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+            <tr>
+                <td class="imagen"><img src="img/16.gif" alt="Imagen16"></td>
+                <td><strong>Peso:</strong><br>162.2 kB</td>
+                <td></td>
+                <td>Info comprimida</td>
+            </tr>
+            <tr>
+                <td class="explica" colspan="4">Explicación</td>
+            </tr>
+        </table>
+    </div>
+
+
+</body>
+</html>
